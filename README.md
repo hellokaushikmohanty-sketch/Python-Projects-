@@ -62,10 +62,9 @@ python bmi_calculator.py
 ```text
 Enter your name: Kaushik
 Enter your weight (kg): 60
-Enter your height (feet): 5.11
-
-Kaushik, your BMI is 24.73
-Category: Healthy Weight ✅
+Enter your height (feet): 5.9
+18.55313487511012
+Kaushik , you are healthy Weight
 ```
 
 ---
@@ -78,15 +77,6 @@ BMI = Weight (kg) / Height² (m²)
 
 ---
 
-## 🎯 Future Improvements
-
-- 🔹 Round BMI to two decimal places
-- 🔹 Add input validation
-- 🔹 Handle invalid inputs using exception handling
-- 🔹 Allow multiple BMI calculations in one session
-- 🔹 Create a GUI version using Tkinter
-
----
 
 ## 📚 Learning Outcomes
 
