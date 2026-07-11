@@ -31,6 +31,7 @@ A simple Python console application that calculates a user's **Body Mass Index (
 BMI-Calculator/
 │── bmi_calculator.py
 │── README.md
+│── screenshot.png
 ```
 
 ---
